@@ -7,7 +7,7 @@
 ## ❤️ Apoya NexoTren
 
 > [!IMPORTANT]
-> **Tu apoyo es muy importante para mantener NexoTren estable y actualizado.**
+> **Mantener NexoTren estable y actualizado a largo plazo es una prioridad.** Las mejoras y el mantenimiento requieren tiempo y recursos; **tu apoyo es muy importante para poder continuarlos**.
 >
 > **[☕ APOYAR A FRANELO EN KO-FI](https://ko-fi.com/franelo)**
 
@@ -23,7 +23,7 @@ NexoTren quiere ser una herramienta fiable para consultar dónde están los tren
 
 El desarrollo continúa en privado. Publicaremos aquí avances generales y la disponibilidad de futuras versiones. Consulta [AVANCES.md](AVANCES.md) para seguir las novedades.
 
-El código y los detalles operativos de la aplicación no se publican en este escaparate.
+La selección, gestión e integración técnica de las fuentes se realizan en privado. No publicamos el código ni los detalles operativos de la aplicación en este escaparate.
 
 ## © Copyright y uso
 

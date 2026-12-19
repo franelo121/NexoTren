@@ -27,6 +27,6 @@ El código y los detalles operativos de la aplicación no se publican en este es
 
 ## © Copyright y uso
 
-**© 2026 franelo. Todos los derechos reservados sobre el desarrollo privado actual y las nuevas versiones de NexoTren.** El código nuevo no es de código abierto: no se autoriza copiarlo, modificarlo ni distribuirlo sin permiso expreso. Esto no revoca la licencia MIT concedida al material publicado anteriormente ni los derechos de terceros.
+**© 2026 franelo. Todos los derechos reservados sobre el desarrollo privado actual y las nuevas versiones de NexoTren.** El código nuevo no es de código abierto: no se autoriza copiarlo, modificarlo ni distribuirlo sin permiso expreso. Los componentes de terceros conservan sus propios derechos.
 
 El desarrollo y las decisiones de publicación corresponden a **franelo**. Por ahora no se aceptan aportaciones de código en este escaparate.

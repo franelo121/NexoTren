@@ -16,4 +16,6 @@ Donar no es necesario para usar NexoTren, no desbloquea funciones y no garantiza
 
 El desarrollo continúa en privado. Publicaremos aquí los avances generales y la disponibilidad de futuras versiones cuando estén verificados. Consulta [AVANCES.md](AVANCES.md) para seguir las novedades.
 
+NexoTren busca mostrar información ferroviaria concreta y útil, señalando cuándo un dato no está disponible o no puede confirmarse. **Los detalles técnicos de sus integraciones permanecen privados.** No ofrecemos garantías de cobertura completa ni de actualización continua.
+
 El desarrollo y las decisiones de publicación corresponden a **franelo**. Por ahora no se aceptan aportaciones de código en este escaparate.

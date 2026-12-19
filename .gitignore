@@ -1,0 +1,24 @@
+# Memoria interna de OpenCode (cualquier directorio)
+AGENTS.md
+CONTEXTO.md
+ESTADO.md
+
+# La aplicación y sus artefactos permanecen fuera del escaparate público.
+lib/
+test/
+integration_test/
+windows/
+android/
+assets/mapa/
+build/
+.dart_tool/
+.flutter-plugins*
+pubspec.yaml
+pubspec.lock
+*.exe
+*.dll
+*.zip
+.env
+.env.*
+*.key
+*.pem

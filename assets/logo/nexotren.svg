@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">NexoTren</title>
+  <desc id="description">Una N construida como dos vías enlazadas; un travesaño turquesa señala el nexo.</desc>
+  <rect width="128" height="128" rx="25" fill="#10191B"/>
+  <path d="M29 91V36L98 91V36" fill="none" stroke="#E7EDE9" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M51 53L77 74" fill="none" stroke="#66D9B6" stroke-width="9" stroke-linecap="square"/>
+  <path d="M24 103H39M88 103H103" fill="none" stroke="#66D9B6" stroke-width="4" stroke-linecap="square"/>
+</svg>

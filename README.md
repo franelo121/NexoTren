@@ -15,13 +15,13 @@ Donar es voluntario. La aplicación muestra un aviso que puedes cerrar; Ko-fi so
 
 ## Última actualización de la aplicación
 
-**19/12/2026 a las 20:30:38 (hora peninsular española, UTC+01:00).** Actualización del desarrollo local; todavía no hay una versión pública descargable.
+**20/12/2026 a las 10:17:45 (hora peninsular española, UTC+01:00).** Última actualización comprobada del desarrollo local; todavía no hay una versión pública descargable.
 
 NexoTren quiere ser una herramienta fiable para consultar dónde están los trenes y conocer los detalles de sus trayectos con información lo más actualizada posible. Cuando un dato no esté disponible o confirmado, la aplicación lo indicará claramente.
 
 ## Estado
 
-El desarrollo continúa en privado. Publicaremos aquí avances generales y la disponibilidad de futuras versiones. Consulta [AVANCES.md](AVANCES.md) para seguir las novedades.
+El desarrollo continúa en privado. La aplicación Windows ya contempla trenes de Media Distancia y AVANT junto a los servicios de larga distancia anteriores, siempre según los datos disponibles; **no garantiza mostrar todos los trenes ni todas las posiciones en directo**. Publicaremos aquí avances generales y la disponibilidad de futuras versiones. Consulta [AVANCES.md](AVANCES.md) para seguir las novedades.
 
 La selección, gestión e integración técnica de las fuentes se realizan en privado. No publicamos el código ni los detalles operativos de la aplicación en este escaparate.
 

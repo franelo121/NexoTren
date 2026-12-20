@@ -8,6 +8,7 @@ La aplicación de escritorio para Windows está en desarrollo privado. Seguimos 
 
 - El radar Windows ya incorpora Media Distancia (Regional), AVANT y AVANT EXP, además de los servicios de larga distancia existentes. Los filtros y la ficha muestran su categoría cuando hay datos disponibles. La cobertura puede ser parcial; una última posición antigua se distingue de una ubicación reciente.
 - El apoyo voluntario desde la aplicación dirige a Ko-fi con confirmación previa. No es necesario donar para usar NexoTren.
+- Primeros ajustes visuales del radar: colores más sobrios, filtros accesibles sin ocupar permanentemente el mapa y menos textos superpuestos. Se han revisado límites e islas y corregido trazos cartográficos que quedaban sueltos en algunas zonas fronterizas. Es trabajo local sujeto a revisión; las demás mejoras visuales siguen pendientes.
 - Se han comprobado pruebas automatizadas, compilación Windows y apertura de la aplicación en el desarrollo local. **Todavía no hay versión pública descargable.**
 
 ## Próximos pasos

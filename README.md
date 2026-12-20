@@ -6,7 +6,7 @@
 
 ## ❤️ Apoya NexoTren
 
-> [!IMPORTANT]
+> **Importante**
 > **Mantener NexoTren estable y actualizado a largo plazo es una prioridad.** Las mejoras y el mantenimiento requieren tiempo y recursos; **tu apoyo es muy importante para poder continuarlos**.
 >
 > **[☕ APOYAR A FRANELO EN KO-FI](https://ko-fi.com/franelo)**

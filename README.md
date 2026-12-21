@@ -15,13 +15,13 @@ Donar es voluntario. La aplicación muestra un aviso que puedes cerrar; Ko-fi so
 
 ## Última actualización de la aplicación
 
-**21/12/2026 a las 12:12:06 (hora peninsular española, UTC+01:00).** Última actualización comprobada del desarrollo local; todavía no hay una versión pública descargable.
+**21/12/2026 a las 16:07:22 (hora peninsular española, UTC+01:00).** Última modificación comprobada de la aplicación local; todavía no hay una versión pública descargable.
 
 NexoTren quiere ser una herramienta fiable para consultar dónde están los trenes y conocer los detalles de sus trayectos con información lo más actualizada posible. Cuando un dato no esté disponible o confirmado, la aplicación lo indicará claramente.
 
 ## Estado
 
-El desarrollo continúa en privado. La aplicación Windows ya contempla larga distancia, Media Distancia, AVANT y Cercanías/Rodalies de Renfe según las posiciones disponibles. Iryo y Ouigo se muestran **solo como posiciones estimadas y aproximadas**, nunca como ubicación exacta ni GPS publicado por la operadora. El radar distingue posiciones reales, estimaciones y demostraciones; **no garantiza mostrar todos los trenes ni todas las posiciones en directo**. El mapa local muestra también contexto geográfico del sur de Francia y Andorra, y se han actualizado los rótulos de ciudades y pueblos. Los nombres se muestran según la escala para evitar solapamientos; las vías actuales son orientativas y su mejora sigue pendiente. La ficha agrupa las explicaciones para facilitar su lectura; el rediseño completo sigue pendiente. Publicaremos aquí avances generales y la disponibilidad de futuras versiones. Consulta [AVANCES.md](AVANCES.md) para seguir las novedades.
+El desarrollo continúa en privado. La aplicación Windows ya contempla larga distancia, Media Distancia, AVANT y Cercanías/Rodalies de Renfe según las posiciones disponibles. Iryo y Ouigo se muestran **solo como posiciones estimadas y aproximadas**, nunca como ubicación exacta ni GPS publicado por la operadora. El radar distingue posiciones reales, estimaciones y demostraciones; **no garantiza mostrar todos los trenes ni todas las posiciones en directo**. La ficha muestra paradas y horarios programados disponibles de Cercanías e Iryo, sin confundirlos con pasos observados; de Ouigo muestra únicamente los detalles disponibles, sin inventar el itinerario completo. Los marcadores sin dirección conocida ya no sugieren un rumbo. El mapa local muestra también contexto geográfico del sur de Francia y Andorra, y se han actualizado los rótulos de ciudades y pueblos. Los nombres se muestran según la escala para evitar solapamientos; las vías actuales son orientativas y su mejora sigue pendiente. La ficha agrupa las explicaciones para facilitar su lectura; el rediseño completo sigue pendiente. Publicaremos aquí avances generales y la disponibilidad de futuras versiones. Consulta [AVANCES.md](AVANCES.md) para seguir las novedades.
 
 La selección, gestión e integración técnica de las fuentes se realizan en privado. No publicamos el código ni los detalles operativos de la aplicación en este escaparate.
 

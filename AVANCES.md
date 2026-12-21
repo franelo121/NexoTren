@@ -6,8 +6,10 @@ La aplicación de escritorio para Windows está en desarrollo privado. Seguimos 
 
 ## Novedades verificadas · 21 de diciembre de 2026
 
+- El radar Windows en desarrollo local incorpora Cercanías/Rodalies cuando hay posiciones publicadas. Iryo y Ouigo aparecen únicamente como **estimaciones aproximadas**, no como ubicaciones exactas ni GPS de esas operadoras. Marcadores, filtros y ficha diferencian lo real, lo estimado y la demostración; la cobertura puede variar y no confirma puntualidad.
+- Se han repetido las pruebas automatizadas, la compilación Windows y la apertura de la aplicación con estos cambios. Falta revisión de uso y distribución; **no hay versión pública descargable**.
 - Se han actualizado los nombres de ciudades y pueblos del mapa local. Las etiquetas se muestran según el nivel de zoom y el espacio disponible, por lo que algunas aparecen al acercarse. Las vías siguen siendo orientativas; mejorar su trazado y cobertura queda para un paso posterior.
-- Se han repetido las pruebas automatizadas y comprobado la compilación y apertura de Windows. La revisión visual completa sigue pendiente; **no hay versión pública descargable**.
+- La revisión visual detallada de los rótulos del mapa sigue pendiente.
 
 ## Novedades verificadas · 20 de diciembre de 2026
 
@@ -20,7 +22,7 @@ La aplicación de escritorio para Windows está en desarrollo privado. Seguimos 
 ## Próximos pasos
 
 - Mejorar la experiencia de uso y completar funcionalidades previstas.
-- Estudiar Iryo y Ouigo después de estabilizar la primera versión Windows; no hay fecha ni posiciones en directo prometidas.
+- Seguir revisando la claridad de las estimaciones de Iryo y Ouigo; no se prometen posiciones exactas ni en directo.
 - Definir una función de meteorología para una fase posterior. Aún no están decididos los datos que mostrará ni su fecha.
 - Verificar la estabilidad antes de ofrecer una versión descargable.
 

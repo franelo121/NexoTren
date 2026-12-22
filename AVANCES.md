@@ -4,6 +4,12 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 22 de diciembre de 2026
+
+- El mapa local incorpora un trazado ferroviario offline más detallado, con distintos niveles de visibilidad al acercarse. Las líneas sirven como contexto visual y **no** son rutas, posiciones ni horarios de los trenes.
+- Franelo ha revisado el aspecto de las vías y lo ha aprobado. También quedó aprobada la revisión visual de los rótulos de ciudades y pueblos. Se han repetido las pruebas automatizadas (69 de aplicación y 3 de integración Windows), la compilación y la apertura del ejecutable local. No se ha comprobado aún el uso prolongado ni la distribución en un Windows limpio.
+- La aplicación y los datos cartográficos permanecen en el desarrollo local. **No hay versión pública descargable.**
+
 ## Novedades verificadas · 21 de diciembre de 2026
 
 - Se ha completado un pulido local de las fichas: Cercanías e Iryo muestran paradas y horarios **programados** cuando están disponibles; no equivalen a llegadas observadas ni confirman puntualidad. Ouigo muestra los detalles disponibles sin inventar un itinerario completo. Los marcadores de Cercanías sin dirección conocida se muestran de forma neutra.
@@ -11,7 +17,7 @@ La aplicación de escritorio para Windows está en desarrollo privado. Seguimos 
 - El radar Windows en desarrollo local incorpora Cercanías/Rodalies cuando hay posiciones publicadas. Iryo y Ouigo aparecen únicamente como **estimaciones aproximadas**, no como ubicaciones exactas ni GPS de esas operadoras. Marcadores, filtros y ficha diferencian lo real, lo estimado y la demostración; la cobertura puede variar y no confirma puntualidad.
 - **No hay versión pública descargable.**
 - Se han actualizado los nombres de ciudades y pueblos del mapa local. Las etiquetas se muestran según el nivel de zoom y el espacio disponible, por lo que algunas aparecen al acercarse. Las vías siguen siendo orientativas; mejorar su trazado y cobertura queda para un paso posterior.
-- La revisión visual detallada de los rótulos del mapa sigue pendiente.
+- En aquel momento quedaba pendiente la revisión visual de los rótulos del mapa; se aprobó posteriormente.
 
 ## Novedades verificadas · 20 de diciembre de 2026
 

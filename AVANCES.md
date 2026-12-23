@@ -4,6 +4,12 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 23 de diciembre de 2026
+
+- Los marcadores del mapa se han renovado: muestran una dirección solo cuando se dispone de ella y la posición sigue vigente. Si no consta el rumbo, permanecen neutros. La selección se destaca; se muestran el código y el desfase publicado solo cuando están disponibles, sin presentar estimaciones ni demostraciones como ubicaciones exactas.
+- Es posible mostrar u ocultar vías, ríos y rótulos del mapa. Esta opción no cambia las posiciones de los trenes ni su procedencia. No se ha añadido una capa de estaciones sin datos y derechos de uso comprobados.
+- El cambio está implementado y probado localmente (71 pruebas de aplicación y 3 de integración Windows, compilación y apertura del ejecutable). Queda pendiente la revisión visual de los nuevos controles y marcadores. El código y los datos permanecen locales; **no hay versión pública descargable**.
+
 ## Novedades verificadas · 22 de diciembre de 2026
 
 - El mapa local incorpora un trazado ferroviario offline más detallado, con distintos niveles de visibilidad al acercarse. Las líneas sirven como contexto visual y **no** son rutas, posiciones ni horarios de los trenes.

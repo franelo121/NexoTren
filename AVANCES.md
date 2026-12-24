@@ -4,6 +4,12 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 24 de diciembre de 2026
+
+- La ficha de cada tren se ha reorganizado para mostrar con más claridad la procedencia, el desfase publicado cuando existe y las secciones de itinerario, paradas, servicio e información. En el panel compacto, las pestañas son visibles y se puede desplazar el contenido para leer las advertencias completas.
+- Se utiliza una **ilustración original genérica**, no una fotografía del tren ni una imagen que identifique su modelo. No se han añadido fotos ajenas sin derechos de uso comprobados, ni se han alterado las posiciones o las fuentes. Los horarios programados y las previsiones siguen separados de las observaciones.
+- La aplicación local pasó 72 pruebas automatizadas y 3 pruebas de integración Windows, además de análisis, compilación y apertura del ejecutable. La inspección visual interactiva de la ficha renovada sigue pendiente. El código y los datos permanecen locales; **todavía no hay versión descargable**.
+
 ## Novedades verificadas · 23 de diciembre de 2026
 
 - Los marcadores del mapa se han renovado: muestran una dirección solo cuando se dispone de ella y la posición sigue vigente. Si no consta el rumbo, permanecen neutros. La selección se destaca; se muestran el código y el desfase publicado solo cuando están disponibles, sin presentar estimaciones ni demostraciones como ubicaciones exactas.

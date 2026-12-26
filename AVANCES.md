@@ -4,6 +4,12 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 26 de diciembre de 2026
+
+- La barra superior se ha reorganizado y el diálogo de filtros separa mejor los grupos y controles; se puede desplazar también en ventanas compactas. La búsqueda mostrada en la cabecera es **solo una vista previa**: escribir, buscar y seguir trenes queda para una fase posterior.
+- El mapa incorpora una capa que permite mostrar u ocultar pequeños puntos de estación AVE sin reemplazar los nombres de ciudades. Al señalar uno se muestran su nombre y su punto publicado; no representa un andén o acceso exacto, la parada confirmada de un tren en vivo ni la totalidad de las estaciones posibles.
+- Franelo revisó y aprobó visualmente este conjunto. El desarrollo local pasó 75 pruebas automatizadas y 3 pruebas de integración Windows, además de análisis, compilación y apertura del ejecutable. **La aplicación, su código, datos y binarios permanecen fuera de este repositorio; no hay versión descargable.**
+
 ## Novedades verificadas · 24 de diciembre de 2026
 
 - La ficha de cada tren se ha reorganizado para mostrar con más claridad la procedencia, el desfase publicado cuando existe y las secciones de itinerario, paradas, servicio e información. En el panel compacto, las pestañas son visibles y se puede desplazar el contenido para leer las advertencias completas.

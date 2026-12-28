@@ -4,6 +4,11 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 28 de diciembre de 2026
+
+- Se ha ajustado la preparación del mapa para que la interfaz pueda seguir respondiendo durante la carga. Una medición local muestra esa mejora de respuesta, pero no una reducción consistente del tiempo total ni del tamaño de los datos.
+- El cambio está guardado únicamente en el desarrollo local. Pasó 75 pruebas automatizadas y 3 de integración Windows, además de análisis, compilación y apertura del ejecutable. La revisión visual específica y una medición prolongada siguen pendientes. **No se publica código, datos ni binarios; todavía no hay descarga.** El buscador sigue siendo solo una vista previa.
+
 ## Novedades verificadas · 26 de diciembre de 2026
 
 - La barra superior se ha reorganizado y el diálogo de filtros separa mejor los grupos y controles; se puede desplazar también en ventanas compactas. La búsqueda mostrada en la cabecera es **solo una vista previa**: escribir, buscar y seguir trenes queda para una fase posterior.

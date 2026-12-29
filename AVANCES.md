@@ -4,6 +4,11 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 29 de diciembre de 2026
+
+- La búsqueda antes mostrada como vista previa ya funciona en el desarrollo local para los trenes **cargados**: admite código, servicio y origen o destino cuando esos datos constan. Al seleccionar un resultado se abre su ficha y se centra el mapa; el seguimiento es opcional y puede desactivarse. No incorpora posiciones nuevas ni convierte estimaciones o datos antiguos en ubicaciones en vivo.
+- Esta versión pasó 79 pruebas automatizadas y 5 de integración Windows, además de análisis, compilación y apertura del ejecutable. **Franelo la revisará visualmente otro día**; no se presenta como aprobada ni como versión descargable. La aplicación, su código, datos y binarios siguen fuera de este repositorio.
+
 ## Novedades verificadas · 28 de diciembre de 2026
 
 - Se ha ajustado la preparación del mapa para que la interfaz pueda seguir respondiendo durante la carga. Una medición local muestra esa mejora de respuesta, pero no una reducción consistente del tiempo total ni del tamaño de los datos.

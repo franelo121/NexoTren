@@ -4,6 +4,12 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 30 de diciembre de 2026
+
+- Los servicios tienen ahora colores diferenciados en los marcadores y en los nombres del buscador. El buscador incorpora filtros rápidos y palabras clave por tipo de tren; las tarjetas muestran el destino y la próxima estación **solo si constan** en los datos cargados. Si faltan, se indica «No disponible».
+- Las estimaciones, observaciones antiguas y demostraciones siguen identificadas: **el color no significa posición en directo**. No se han añadido trenes ni fuentes nuevas ni se garantiza cobertura completa.
+- Cambio guardado en un commit local privado. Se verificaron 82 pruebas automatizadas, 5 de integración Windows, análisis, compilación y apertura del ejecutable. La revisión visual de franelo sigue pendiente; **no se publica aquí código, datos ni binarios**.
+
 ## Novedades verificadas · 29 de diciembre de 2026
 
 - La búsqueda antes mostrada como vista previa ya funciona en el desarrollo local para los trenes **cargados**: admite código, servicio y origen o destino cuando esos datos constan. Al seleccionar un resultado se abre su ficha y se centra el mapa; el seguimiento es opcional y puede desactivarse. No incorpora posiciones nuevas ni convierte estimaciones o datos antiguos en ubicaciones en vivo.

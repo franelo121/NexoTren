@@ -4,6 +4,12 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 1 de enero de 2027
+
+- Los puntos de estación AVE tienen un símbolo más visible y se distinguen mejor de los rótulos de ciudades. Su ubicación publicada no indica el andén, el acceso ni la parada vigente de un tren. Los mensajes al señalar trenes y estaciones, el crédito cartográfico y los indicadores de procedencia son más legibles; siguen identificándose estimaciones, observaciones antiguas y demostraciones.
+- El mapa muestra menos pueblos pequeños a escalas generales, mantiene prioridad visual para localidades cercanas a estaciones publicadas y recupera detalle al acercar. No se han eliminado localidades ni se deducen itinerarios o paradas por proximidad. Se ha ajustado la consulta de rótulos durante el desplazamiento, **sin demostrar todavía una mejora de fluidez en uso real**.
+- El botón «Apoya NexoTren» abre Ko-fi al pulsarlo; el aviso periódico sigue pudiendo cerrarse. No hay anuncios ni pagos integrados. Los cambios están guardados solo en el desarrollo local: pasaron 83 pruebas de aplicación, 5 de integración Windows, análisis y compilación, y se abrió el ejecutable. **La revisión visual sigue pendiente; aquí no se publica código, datos ni binarios, y no hay descarga.**
+
 ## Novedades verificadas · 30 de diciembre de 2026
 
 - Los servicios tienen ahora colores diferenciados en los marcadores y en los nombres del buscador. El buscador incorpora filtros rápidos y palabras clave por tipo de tren; las tarjetas muestran el destino y la próxima estación **solo si constan** en los datos cargados. Si faltan, se indica «No disponible».

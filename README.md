@@ -15,7 +15,7 @@ Donar es voluntario. La aplicación muestra un aviso que puedes cerrar; Ko-fi so
 
 ## Última actualización de la aplicación
 
-**01/01/2027 a las 14:37:01 (hora peninsular española, UTC+01:00).** Fecha del último commit comprobado de la aplicación local, no de esta edición documental; todavía no hay una versión pública descargable.
+**02/01/2027 a las 16:50:25 (hora peninsular española, UTC+01:00).** Fecha del último commit comprobado de la aplicación local, no de esta edición documental; todavía no hay una versión pública descargable.
 
 NexoTren quiere ser una herramienta fiable para consultar dónde están los trenes y conocer los detalles de sus trayectos con información lo más actualizada posible. Cuando un dato no esté disponible o confirmado, la aplicación lo indicará claramente.
 
@@ -23,7 +23,7 @@ NexoTren quiere ser una herramienta fiable para consultar dónde están los tren
 
 NexoTren para Windows sigue en **desarrollo privado, sin versión descargable**. Permite consultar, buscar y seguir trenes cargados en el mapa; la cobertura y la actualidad de las posiciones **no están garantizadas**. Iryo y Ouigo aparecen como **estimaciones aproximadas, no GPS de las operadoras**; las posiciones antiguas y las demostraciones están identificadas.
 
-El mapa y las fichas muestran solo la información disponible. Los puntos de estación AVE no identifican un andén, un acceso ni una parada vigente; las vías son orientativas. Se han mejorado la visibilidad de las estaciones, los avisos sobre datos y la densidad de pueblos a distintas escalas. **La revisión visual y la comprobación del rendimiento en uso real siguen pendientes.** Consulta [AVANCES.md](AVANCES.md) para más novedades.
+El mapa y las fichas muestran solo la información disponible. Los puntos de estación AVE no identifican un andén, un acceso ni una parada vigente; las vías son orientativas. También se pueden consultar avisos generales y cancelaciones publicadas, así como la evolución del desfase disponible de un tren: **no confirman por sí solos su circulación ni su puntualidad**. **La revisión visual y la comprobación del rendimiento en uso real siguen pendientes.** Consulta [AVANCES.md](AVANCES.md) para más novedades.
 
 ## © Copyright y uso
 

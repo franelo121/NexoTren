@@ -4,6 +4,12 @@
 
 La aplicación de escritorio para Windows está en desarrollo privado. Seguimos trabajando en su funcionamiento, presentación y estabilidad. Este espacio comunica avances generales, sin publicar la implementación ni sus integraciones.
 
+## Novedades verificadas · 2 de enero de 2027
+
+- Se pueden consultar bajo demanda avisos generales de Cercanías/Rodalies y cancelaciones publicadas de larga distancia Renfe. Si los datos no están disponibles o son antiguos, la aplicación lo indica. **Que no aparezca un aviso o una cancelación no garantiza servicio normal ni que un tren esté circulando.** Los avisos de red no se asignan automáticamente a trenes del mapa.
+- En la ficha de un tren de larga distancia con datos recientes se puede pedir la evolución de su desfase publicado. No convierte horarios o previsiones en llegadas observadas; un cero o un hueco no demuestra puntualidad. No se inventan datos equivalentes para Iryo u Ouigo.
+- Cambios guardados **solo en un commit local privado**. Formato y análisis limpios, 90 pruebas de aplicación y 6 de integración Windows, compilación y apertura del ejecutable. La revisión visual y una prueba en Windows limpio siguen pendientes. Este repositorio contiene solo novedades: **sin código, datos ni binarios descargables**.
+
 ## Novedades verificadas · 1 de enero de 2027
 
 - Los puntos de estación AVE tienen un símbolo más visible y se distinguen mejor de los rótulos de ciudades. Su ubicación publicada no indica el andén, el acceso ni la parada vigente de un tren. Los mensajes al señalar trenes y estaciones, el crédito cartográfico y los indicadores de procedencia son más legibles; siguen identificándose estimaciones, observaciones antiguas y demostraciones.
